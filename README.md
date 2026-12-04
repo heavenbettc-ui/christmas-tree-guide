@@ -2,6 +2,8 @@
 
 适用于 Windows 和 macOS。有摄像头可以开启手势控制，也可以用鼠标拖动旋转、滚轮缩放。
 
+**[下载圣诞树 ZIP](https://codeload.github.com/guoshanshan520/christmas-tree/zip/refs/heads/main)** · [来源与版权](./%E6%9D%A5%E6%BA%90%E4%B8%8E%E7%89%88%E6%9D%83.md)
+
 ## 一句话交给 AI
 
 ```text
@@ -12,7 +14,7 @@
 
 ## 下载与准备
 
-1. 打开[项目下载页](https://github.com/guoshanshan520/christmas-tree)，点击 **Code → Download ZIP**，然后解压到一个准备长期保留的文件夹。
+1. 点击上方的 **下载圣诞树 ZIP**，然后解压到一个准备长期保留的文件夹。
 2. 项目需要 Node.js 18 或更高版本。可在终端用 `node -v` 检查。需要安装时，从 [Node.js 官网](https://nodejs.org/) 下载适合当前系统的 LTS 版。
 
 ## Windows
@@ -30,7 +32,3 @@
 ## 打开手势控制
 
 点击网页里的 **手势控制**，允许浏览器使用摄像头。把整只手放进镜头，张开手掌试试星光效果。若直接双击 `index.html` 导致白屏，请用对应系统的启动入口。
-
-## 项目来源
-
-安装文件来自 [guoshanshan520/christmas-tree](https://github.com/guoshanshan520/christmas-tree)，该仓库整理自 Aurora Noël。代码、画面和音乐的版权说明见[上游项目](https://github.com/guoshanshan520/christmas-tree#版权)。
